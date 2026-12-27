@@ -29,21 +29,6 @@ export const serviceGroups = [
         price: '₹55 / nail',
       },
       {
-        title: 'Custom Sizing',
-        description: '',
-        price: '₹450',
-      },
-      {
-        title: 'Solid Color + 2 Accent Nails',
-        description: '',
-        price: '₹499',
-      },
-      {
-        title: 'Solid Color + Simple French',
-        description: '',
-        price: '₹550',
-      },
-      {
         title: 'Rhinestones',
         description: 'Charged per nail that receives rhinestones.',
         price: '₹40 / nail',
@@ -63,6 +48,32 @@ export const serviceGroups = [
         title: 'Soft gel extensions',
         description: '',
         price: '₹1,200',
+      },
+    ],
+  },
+  {
+    title: 'Press On',
+    note: '',
+    items: [
+      {
+        title: 'Custom Sizing',
+        description: '',
+        price: '₹450',
+      },
+      {
+        title: 'Solid Color + 2 Accent Nails',
+        description: '',
+        price: '₹499',
+      },
+      {
+        title: 'Solid Color + Simple French',
+        description: '',
+        price: '₹550',
+      },
+      {
+        title: 'Application',
+        description: '',
+        price: '₹150',
       },
     ],
   },
